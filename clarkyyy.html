@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday 🤍</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #1b2a41, #0f172a);
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .wrapper {
+      width: 100%;
+      max-width: 420px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 25px;
+      padding: 30px 25px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+      text-align: center;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      opacity: 0.85;
+      margin-bottom: 25px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .message {
+      font-size: 0.95rem;
+      line-height: 1.8;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      border-radius: 30px;
+      border: none;
+      background: #facc15;
+      color: #1e293b;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background: #fde047;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .music-note {
+      font-size: 0.8rem;
+      opacity: 0.7;
+      margin-top: 15px;
+    }
+
+    footer {
+      margin-top: 15px;
+      font-size: 0.75rem;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" loop>
+    <source src="love-is-the-ridleys.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="wrapper">
+    <h1>Happy Birthday, [His Name] 🎂</h1>
+    <p class="subtitle">a little space on the internet, just for you</p>
+
+    <div class="card">
+      <p class="message">
+        Happy birthday 🤍  
+        I hope today feels soft, warm, and full of love — just like you.
+        Thank you for being someone who makes things feel lighter
+        without even trying.
+      </p>
+    </div>
+
+    <div class="card">
+      <p class="message">
+        I’m grateful for the moments we share,
+        the conversations, the laughs,
+        and even the quiet times.
+        You’re special — more than you realize.
+      </p>
+    </div>
+
+    <button onclick="playMusicAndReveal()">
+      Tap for a little surprise ✨
+    </button>
+
+    <div id="surprise" class="card hidden">
+      <p class="message">
+        I’m cheering for you, always.  
+        May this year bring you peace,
+        growth, and love that feels easy.
+        Happy birthday 🤍
+      </p>
+    </div>
+
+    <p class="music-note">
+      🎶 Love Is — The Ridleys
+    </p>
+
+    <footer>
+      made with quiet love
+    </footer>
+  </div>
+
+  <script>
+    function playMusicAndReveal() {
+      const music = document.getElementById("bgMusic");
+      music.play();
+      document.getElementById("surprise").classList.remove("hidden");
+    }
+  </script>
+
+</body>
+</html>
